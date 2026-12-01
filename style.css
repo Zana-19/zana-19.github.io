@@ -361,3 +361,20 @@ footer {
         font-size: 36px;
     }
 }
+
+
+/* ABOUT ME SECTION */
+
+.about-section h3 {
+    color: var(--white);
+    font-size: 21px;
+    margin-bottom: 20px;
+}
+
+.about-section p {
+    max-width: 750px;
+    margin-bottom: 18px;
+    color: var(--text-grey);
+    line-height: 1.9;
+}
+
