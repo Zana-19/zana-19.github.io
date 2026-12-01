@@ -6,109 +6,408 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Zana | IT & Cybersecurity Portfolio</title>
+    <title>Zana | Cybersecurity & Technology Portfolio</title>
 
-    <meta name="description" content="Portfolio of an Information Technology graduate specialising in Security and Network Engineering.">
+    <meta name="description" content="Makhosazana Mthembu's IT portfolio, showcasing cybersecurity, network engineering, digital forensics and technology projects.">
+
+    <meta name="theme-color" content="#0b0b14">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- BACKGROUND EFFECTS -->
+
+    <div class="background-glow glow-purple"></div>
+    <div class="background-glow glow-lime"></div>
+
     <!-- NAVIGATION -->
-    <header>
+
+    <header class="header">
+
         <nav class="navbar">
+
             <a href="#home" class="logo">ZANA<span>.</span></a>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
+            <button class="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-links">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+
+                <li><a href="#home" class="active">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="nav-contact">Let's Connect ↗</a></li>
+
             </ul>
+
         </nav>
+
     </header>
+
 
     <main>
 
-        <!-- HOME SECTION -->
+        <!-- =================================
+             HERO SECTION
+        ================================== -->
+
         <section id="home" class="hero">
 
-            <div class="hero-content">
-                <p class="intro">HELLO, I'M ZANA</p>
+            <div class="hero-content reveal">
+
+                <div class="availability">
+
+                    <span class="status-dot"></span>
+
+                    IT GRADUATE IN THE MAKING · SOUTH AFRICA
+
+                </div>
+
+                <p class="intro">HELLO, WORLD. I'M ZANA.</p>
 
                 <h1>
-                    Information Technology
-                    <span>Security & Network Engineering</span>
+
+                    Curious mind.
+                    <br>
+
+                    <span class="gradient-text">
+                        Security focused.
+                    </span>
+
+                    <br>
+
+                    Technology driven.
+
                 </h1>
 
                 <p class="hero-description">
-                    I am an emerging IT professional interested in
-                    cybersecurity, digital forensics, network engineering
-                    and developing secure technology solutions.
+
+                    I'm an emerging Information Technology professional
+                    specialising in Security and Network Engineering.
+
+                    I'm interested in cybersecurity, digital forensics,
+                    network infrastructure and building technology
+                    that solves real-world problems.
+
                 </p>
 
                 <div class="hero-buttons">
-                    <a href="#projects" class="btn primary-btn">View My Work</a>
-                    <a href="#contact" class="btn secondary-btn">Contact Me</a>
+
+                    <a href="#projects" class="btn primary-btn">
+
+                        Explore My Work <span>↗</span>
+
+                    </a>
+
+                    <a href="#contact" class="btn secondary-btn">
+
+                        Get In Touch
+
+                    </a>
+
                 </div>
+
+                <div class="hero-footnote">
+
+                    <span class="footnote-line"></span>
+
+                    BUILDING. LEARNING. QUESTIONING. REPEATING.
+
+                </div>
+
+            </div>
+
+
+            <!-- CYBERSECURITY TERMINAL VISUAL -->
+
+            <div class="hero-visual reveal">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+
+                <div class="terminal-card">
+
+                    <div class="terminal-header">
+
+                        <div class="window-dots">
+
+                            <span></span>
+                            <span></span>
+                            <span></span>
+
+                        </div>
+
+                        <span>zana@portfolio:~</span>
+
+                        <span class="terminal-version">v1.0</span>
+
+                    </div>
+
+                    <div class="terminal-body">
+
+                        <p class="terminal-muted">
+                            // A little about me
+                        </p>
+
+                        <p>
+                            <span class="terminal-purple">const</span>
+                            developer = {
+                        </p>
+
+                        <p class="terminal-indent">
+                            name:
+                            <span class="terminal-lime">
+                                "Makhosazana"
+                            </span>,
+                        </p>
+
+                        <p class="terminal-indent">
+                            field:
+                            <span class="terminal-cyan">
+                                "Cybersecurity"
+                            </span>,
+                        </p>
+
+                        <p class="terminal-indent">
+                            focus: [
+                        </p>
+
+                        <p class="terminal-indent terminal-more">
+                            "Digital Forensics",
+                        </p>
+
+                        <p class="terminal-indent terminal-more">
+                            "Network Security",
+                        </p>
+
+                        <p class="terminal-indent terminal-more">
+                            "Technology"
+                        </p>
+
+                        <p class="terminal-indent">],</p>
+
+                        <p class="terminal-indent">
+                            mindset:
+                            <span class="terminal-pink">
+                                "Always learning"
+                            </span>
+                        </p>
+
+                        <p>};</p>
+
+                        <div class="terminal-divider"></div>
+
+                        <div class="terminal-status">
+
+                            <span class="status-dot"></span>
+
+                            SYSTEM STATUS:
+                            <span class="terminal-lime">
+                                LEARNING IN PROGRESS
+                            </span>
+
+                        </div>
+
+                        <p class="terminal-prompt">
+                            $ <span class="typing-text">explore --future</span>
+                            <span class="cursor">_</span>
+                        </p>
+
+                    </div>
+
+                </div>
+
+                <div class="floating-label floating-top">
+
+                    <span>✳</span> SECURITY MINDED
+
+                </div>
+
+                <div class="floating-label floating-bottom">
+
+                    <span>⌘</span> ALWAYS BUILDING
+
+                </div>
+
             </div>
 
         </section>
 
 
-        <!-- ABOUT SECTION -->
+        <!-- INTEREST STRIP -->
+
+        <div class="interest-strip">
+
+            <div class="strip-content">
+
+                <span>CYBERSECURITY</span>
+                <span class="strip-star">✳</span>
+
+                <span>DIGITAL FORENSICS</span>
+                <span class="strip-star">✳</span>
+
+                <span>NETWORK ENGINEERING</span>
+                <span class="strip-star">✳</span>
+
+                <span>TECH INNOVATION</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- =================================
+             ABOUT SECTION
+        ================================== -->
+
         <section id="about" class="section about-section">
 
-            <p class="intro">GET TO KNOW ME</p>
+            <div class="section-heading reveal">
 
-            <h2>About Me<span>.</span></h2>
+                <p class="intro">01 / THE PERSON BEHIND THE SCREEN</p>
 
-            <h3>Technology, Security & Problem Solving.</h3>
+                <h2>
+                    More than just
+                    <span class="gradient-text">technology.</span>
+                </h2>
 
-            <p>
-                I have completed my final year of a Bachelor of Science
-                in Information Technology at Eduvos, specialising in
-                Security and Network Engineering.
-            </p>
+            </div>
 
-            <p>
-                My interests include cybersecurity, digital forensics,
-                network infrastructure and the development of secure
-                technology solutions. I enjoy exploring how technology
-                can address real-world challenges, particularly in
-                information security and digital innovation.
-            </p>
 
-            <p>
-                Beyond my academic work, I have developed leadership,
-                peer-support and collaboration skills through university
-                involvement, including serving as a class representative
-                and tutor.
-            </p>
+            <div class="about-layout">
 
-            <p>
-                I am continuously developing my technical capabilities
-                through practical projects, independent learning and
-                professional development.
-            </p>
+                <div class="about-text reveal">
 
-            <div class="about-highlight">
+                    <p class="about-lead">
 
-                <div>
-                    <h3>80%</h3>
-                    <p>Academic Average</p>
+                        I believe technology is most interesting
+                        when it solves problems that actually matter.
+
+                    </p>
+
+                    <p>
+
+                        I have completed my final year of a Bachelor
+                        of Science in Information Technology at Eduvos,
+                        specialising in Security and Network Engineering.
+
+                    </p>
+
+                    <p>
+
+                        My academic journey has introduced me to
+                        cybersecurity, networking, programming,
+                        information security and digital forensics.
+                        I'm particularly interested in understanding
+                        how systems work, where vulnerabilities exist
+                        and how technology can be used to address
+                        security challenges.
+
+                    </p>
+
+                    <p>
+
+                        I also enjoy exploring ideas beyond the
+                        traditional boundaries of IT. One example
+                        is ConnectedCare, a healthcare technology
+                        concept focused on improving access to
+                        independent healthcare professionals.
+
+                    </p>
+
+                    <p>
+
+                        Outside technical development, I have gained
+                        experience in leadership, communication and
+                        peer support through serving as a university
+                        class representative and tutor.
+
+                    </p>
+
+                    <p>
+
+                        I'm continuing to build my practical experience
+                        through personal projects, professional
+                        development and independent learning.
+
+                    </p>
+
                 </div>
 
-                <div>
-                    <h3>2024</h3>
-                    <p>Golden Key Member Since</p>
-                </div>
 
-                <div>
-                    <h3>BSc IT</h3>
-                    <p>Information Technology</p>
+                <div class="about-sidebar reveal">
+
+                    <div class="profile-note">
+
+                        <p class="note-symbol">✳</p>
+
+                        <p class="note-label">A LITTLE PHILOSOPHY</p>
+
+                        <h3>
+                            Stay curious.
+                            Think critically.
+                            Build with purpose.
+                        </h3>
+
+                        <p class="note-footer">
+                            A mindset I'm taking into my career.
+                        </p>
+
+                    </div>
+
+
+                    <div class="achievement-grid">
+
+                        <div class="achievement">
+
+                            <span class="achievement-number">80%</span>
+
+                            <span class="achievement-label">
+                                Academic average
+                            </span>
+
+                        </div>
+
+
+                        <div class="achievement">
+
+                            <span class="achievement-number">2024</span>
+
+                            <span class="achievement-label">
+                                Golden Key member since
+                            </span>
+
+                        </div>
+
+
+                        <div class="achievement achievement-wide">
+
+                            <span class="achievement-number">BSc IT</span>
+
+                            <span class="achievement-label">
+                                Security & Network Engineering
+                            </span>
+
+                        </div>
+
+                    </div>
+
                 </div>
 
             </div>
@@ -116,48 +415,140 @@
         </section>
 
 
-        <!-- SKILLS SECTION -->
-        <section id="skills" class="section">
+        <!-- =================================
+             SKILLS SECTION
+        ================================== -->
 
-            <p class="intro">WHAT I'M DEVELOPING</p>
+        <section id="skills" class="section skills-section">
 
-            <h2>Technical Skills<span>.</span></h2>
+            <div class="section-heading reveal">
 
-            <p class="section-description">
-                Areas of technology I have studied and continue to
-                develop through academic work and practical learning.
-            </p>
+                <p class="intro">02 / THE TECHNICAL SIDE</p>
+
+                <h2>
+                    Things I'm
+                    <span class="gradient-text">working with.</span>
+                </h2>
+
+                <p class="section-description">
+
+                    Technical areas I've studied, applied in academic
+                    projects and continue to develop through practical
+                    learning.
+
+                </p>
+
+            </div>
+
 
             <div class="skills-grid">
 
-                <div class="skill-card">
+                <div class="skill-card reveal">
+
+                    <span class="skill-number">01</span>
+
+                    <div class="skill-icon lime-icon">⌘</div>
+
                     <h3>Cybersecurity</h3>
-                    <p>Information security principles and security awareness.</p>
+
+                    <p>
+                        Information security principles,
+                        security awareness and identifying
+                        potential security risks.
+                    </p>
+
+                    <span class="skill-category">SECURITY</span>
+
                 </div>
 
-                <div class="skill-card">
+
+                <div class="skill-card reveal">
+
+                    <span class="skill-number">02</span>
+
+                    <div class="skill-icon cyan-icon">⌁</div>
+
                     <h3>Network Engineering</h3>
-                    <p>Networking concepts, infrastructure and network security.</p>
+
+                    <p>
+                        Networking fundamentals, infrastructure,
+                        network communication and network security.
+                    </p>
+
+                    <span class="skill-category">NETWORKS</span>
+
                 </div>
 
-                <div class="skill-card">
+
+                <div class="skill-card reveal">
+
+                    <span class="skill-number">03</span>
+
+                    <div class="skill-icon purple-icon">{ }</div>
+
                     <h3>Python</h3>
-                    <p>Programming fundamentals and project development.</p>
+
+                    <p>
+                        Programming fundamentals, scripting
+                        and developing practical technology solutions.
+                    </p>
+
+                    <span class="skill-category">PROGRAMMING</span>
+
                 </div>
 
-                <div class="skill-card">
+
+                <div class="skill-card reveal">
+
+                    <span class="skill-number">04</span>
+
+                    <div class="skill-icon pink-icon">⌕</div>
+
                     <h3>Digital Forensics</h3>
-                    <p>Evidence acquisition, integrity and forensic principles.</p>
+
+                    <p>
+                        Evidence acquisition, evidence integrity,
+                        hashing and forensic investigation principles.
+                    </p>
+
+                    <span class="skill-category">INVESTIGATION</span>
+
                 </div>
 
-                <div class="skill-card">
+
+                <div class="skill-card reveal">
+
+                    <span class="skill-number">05</span>
+
+                    <div class="skill-icon cyan-icon">$_</div>
+
                     <h3>Linux</h3>
-                    <p>Operating system fundamentals and command-line concepts.</p>
+
+                    <p>
+                        Operating system fundamentals,
+                        command-line concepts and system administration.
+                    </p>
+
+                    <span class="skill-category">SYSTEMS</span>
+
                 </div>
 
-                <div class="skill-card">
+
+                <div class="skill-card reveal">
+
+                    <span class="skill-number">06</span>
+
+                    <div class="skill-icon lime-icon">◈</div>
+
                     <h3>Information Security</h3>
-                    <p>Security principles, risk awareness and data protection.</p>
+
+                    <p>
+                        Data protection, security principles,
+                        risk awareness and information confidentiality.
+                    </p>
+
+                    <span class="skill-category">INFORMATION</span>
+
                 </div>
 
             </div>
@@ -165,266 +556,740 @@
         </section>
 
 
-        <!-- PROJECTS SECTION -->
-        <section id="projects" class="section">
+        <!-- =================================
+             PROJECTS SECTION
+        ================================== -->
 
-            <p class="intro">MY WORK</p>
+        <section id="projects" class="section projects-section">
 
-            <h2>Featured Projects<span>.</span></h2>
+            <div class="section-heading reveal">
 
-            <p class="section-description">
-                Academic and conceptual projects demonstrating my
-                interest in technology, cybersecurity and practical
-                problem-solving.
-            </p>
+                <p class="intro">03 / IDEAS INTO IMPLEMENTATION</p>
+
+                <h2>
+                    Selected
+                    <span class="gradient-text">projects.</span>
+                </h2>
+
+                <p class="section-description">
+
+                    A collection of academic work and technology
+                    concepts that reflect my interests, technical
+                    development and approach to solving problems.
+
+                </p>
+
+            </div>
 
 
             <!-- DIGITAL FORENSICS PROJECT -->
-            <div class="project-card">
 
-                <p class="project-category">FINAL-YEAR GROUP PROJECT</p>
+            <article class="project-card forensic-project reveal">
 
-                <h3>Digital Forensics Evidence Acquisition Framework</h3>
+                <div class="project-topline">
 
-                <h4>Project Origin & Leadership</h4>
+                    <p class="project-category">
+                        01 / FINAL-YEAR GROUP PROJECT
+                    </p>
 
-                <p>
-                    The project was conceptualised by Lesedi Motswiri,
-                    who also served as the group leader. His original
-                    idea provided the foundation for the development
-                    of the forensic evidence acquisition framework.
+                    <span class="project-status">
+                        COMPLETED ACADEMIC PROJECT
+                    </span>
+
+                </div>
+
+
+                <div class="project-header">
+
+                    <div>
+
+                        <p class="project-overline">
+                            DIGITAL FORENSICS · CYBERSECURITY
+                        </p>
+
+                        <h3>
+                            Digital Forensics
+                            Evidence Acquisition Framework
+                        </h3>
+
+                    </div>
+
+                    <div class="project-symbol forensic-symbol">
+                        ◈
+                    </div>
+
+                </div>
+
+
+                <p class="project-summary">
+
+                    A Python-based digital forensic evidence
+                    acquisition framework designed to collect
+                    and securely transmit potentially valuable
+                    evidence during express kidnapping incidents.
+
                 </p>
 
 
-                <h4>Why We Chose This Project</h4>
+                <div class="project-detail-grid">
 
-                <p>
-                    South Africa faces serious challenges relating to
-                    violent crime, including express kidnapping. During
-                    these incidents, victims may be forced to withdraw
-                    money, access their banking applications or
-                    authenticate financial transactions under threat.
-                </p>
+                    <div class="project-detail">
 
-                <p>
-                    We recognised that situations involving coercion
-                    create a significant security problem. Victims may
-                    be unable to contact authorities, report an
-                    incident or deliberately collect information that
-                    could help investigators afterwards.
-                </p>
+                        <span class="detail-label">
+                            THE PROJECT ORIGIN
+                        </span>
 
-                <p>
-                    We therefore wanted to explore how technology
-                    could be used to discreetly acquire and preserve
-                    potentially valuable digital evidence during
-                    such incidents. Our objective was to develop a
-                    solution that could support subsequent
-                    investigations while considering the safety of
-                    a person experiencing coercion.
-                </p>
+                        <h4>Leadership & Collaboration</h4>
+
+                        <p>
+
+                            The project was conceptualised by
+                            <strong>Lesedi Motswiri</strong>, who
+                            also served as the group leader.
+
+                            His original idea provided the foundation
+                            for the development of the framework.
+
+                        </p>
+
+                    </div>
 
 
-                <h4>Project Objective</h4>
+                    <div class="project-detail">
 
-                <p>
-                    The objective was to develop a Python-based
-                    digital forensic evidence acquisition framework
-                    that could be triggered during a banking
-                    authentication process using a designated
-                    panic PIN.
-                </p>
+                        <span class="detail-label">
+                            THE PROBLEM
+                        </span>
 
-                <p>
-                    The framework was designed to collect relevant
-                    environmental and contextual evidence, transmit
-                    it securely to a remote server and support
-                    subsequent forensic examination.
-                </p>
+                        <h4>Why We Chose This Project</h4>
 
+                        <p>
 
-                <h4>How the System Worked</h4>
+                            Express kidnapping creates situations
+                            where victims may be forced to access
+                            banking applications, withdraw money
+                            or authenticate transactions under threat.
 
-                <p>
-                    We implemented a discreet panic PIN mechanism.
-                    When a user under duress entered the designated
-                    PIN instead of their normal banking PIN, the
-                    mechanism triggered the evidence acquisition
-                    process without openly alerting a potential
-                    perpetrator.
-                </p>
+                            We wanted to explore how technology
+                            could help preserve evidence when
+                            victims cannot safely report an incident.
 
-                <p>
-                    The system collected images, voice recordings
-                    and location data. The acquired evidence was
-                    transmitted to a remote server for subsequent
-                    examination by investigators.
-                </p>
+                        </p>
+
+                    </div>
+
+                </div>
 
 
-                <h4>Security Implementation</h4>
+                <div class="project-story">
 
-                <ul>
-                    <li>
-                        <strong>Python:</strong>
-                        Used for the evidence acquisition framework.
-                    </li>
+                    <span class="detail-label">
+                        THE MOTIVATION
+                    </span>
 
-                    <li>
-                        <strong>SHA-256:</strong>
-                        Used for hashing to support evidence integrity
-                        verification.
-                    </li>
+                    <h4>Why did this matter?</h4>
 
-                    <li>
-                        <strong>TLS:</strong>
-                        Used to secure communication with the remote server.
-                    </li>
+                    <p>
 
-                    <li>
-                        <strong>JSON:</strong>
-                        Used to structure data for transmission.
-                    </li>
-                </ul>
+                        Our starting point was a real-world security
+                        challenge. During an express kidnapping,
+                        valuable evidence may be lost because
+                        victims have limited opportunities to
+                        contact authorities or deliberately
+                        document what is happening.
 
+                    </p>
 
-                <h4>My Contribution</h4>
+                    <p>
 
-                <p>
-                    I contributed equally to the development of the
-                    project as part of the four-member team. One of
-                    my contributions was proposing the panic PIN
-                    mechanism, which was implemented as one of the
-                    system's core security features.
-                </p>
+                        We wanted to investigate whether a discreet
+                        mechanism could help collect relevant
+                        environmental and contextual information
+                        during such incidents.
+
+                        The intention was to support subsequent
+                        forensic investigations by preserving
+                        potentially useful digital evidence.
+
+                    </p>
+
+                </div>
 
 
-                <h4>Project Team & Acknowledgements</h4>
+                <div class="project-story">
 
-                <ul>
-                    <li>
-                        <strong>Lesedi Motswiri:</strong>
-                        Project originator and group leader.
-                    </li>
+                    <span class="detail-label">
+                        SYSTEM DESIGN
+                    </span>
 
-                    <li>
-                        <strong>Obed Pilusa:</strong>
-                        Project team member.
-                    </li>
+                    <h4>How the framework worked</h4>
 
-                    <li>
-                        <strong>Makhosazana Mthembu:</strong>
-                        Project team member and contributor of the
-                        panic PIN mechanism.
-                    </li>
+                    <p>
 
-                    <li>
-                        <strong>Nozuko Makroti:</strong>
-                        Project team member.
-                    </li>
-                </ul>
+                        We developed a panic PIN mechanism
+                        associated with a banking authentication
+                        process. When the designated panic PIN
+                        was entered instead of the normal PIN,
+                        the mechanism triggered the evidence
+                        acquisition process.
 
-                <p>
-                    All four members contributed equally to the
-                    development and implementation of the project.
-                    We acknowledge Lesedi's role in originating
-                    the project idea and leading the team.
-                </p>
+                    </p>
+
+                    <p>
+
+                        The framework collected images,
+                        voice recordings and location information.
+                        The acquired evidence was then transmitted
+                        to a remote server for subsequent
+                        examination by investigators.
+
+                    </p>
+
+                </div>
+
+
+                <div class="project-story">
+
+                    <span class="detail-label">
+                        SECURITY IMPLEMENTATION
+                    </span>
+
+                    <h4>Technologies & Security Measures</h4>
+
+                    <div class="security-list">
+
+                        <div>
+
+                            <span>01</span>
+
+                            <p>
+                                <strong>Python</strong><br>
+                                Used to develop the evidence
+                                acquisition framework.
+                            </p>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>02</span>
+
+                            <p>
+                                <strong>SHA-256</strong><br>
+                                Used for hashing to support
+                                evidence integrity verification.
+                            </p>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>03</span>
+
+                            <p>
+                                <strong>TLS</strong><br>
+                                Secured communication between
+                                the application and remote server.
+                            </p>
+
+                        </div>
+
+
+                        <div>
+
+                            <span>04</span>
+
+                            <p>
+                                <strong>JSON</strong><br>
+                                Used to structure information
+                                for transmission.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="contribution-box">
+
+                    <span class="detail-label">
+                        MY CONTRIBUTION
+                    </span>
+
+                    <h4>What I brought to the project</h4>
+
+                    <p>
+
+                        I contributed equally to the development
+                        and implementation of the project as part
+                        of a four-member team.
+
+                        One of my contributions was proposing
+                        the panic PIN mechanism, which we
+                        implemented as a core feature of the
+                        framework.
+
+                    </p>
+
+                </div>
+
+
+                <div class="team-section">
+
+                    <span class="detail-label">
+                        THE PEOPLE BEHIND THE PROJECT
+                    </span>
+
+                    <h4>Project Team</h4>
+
+                    <div class="team-list">
+
+                        <div>
+
+                            <strong>Lesedi Motswiri</strong>
+
+                            <span>Project originator & group leader</span>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>Obed Pilusa</strong>
+
+                            <span>Project team member</span>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>Makhosazana Mthembu</strong>
+
+                            <span>Project team member · Panic PIN contributor</span>
+
+                        </div>
+
+
+                        <div>
+
+                            <strong>Nozuko Makroti</strong>
+
+                            <span>Project team member</span>
+
+                        </div>
+
+                    </div>
+
+                    <p class="team-note">
+
+                        All four members contributed equally.
+                        We acknowledge Lesedi's role in originating
+                        the project idea and leading the team.
+
+                    </p>
+
+                </div>
 
 
                 <div class="project-tech">
+
                     <span>Python</span>
                     <span>SHA-256</span>
                     <span>TLS</span>
                     <span>JSON</span>
                     <span>Digital Forensics</span>
                     <span>Cybersecurity</span>
+
                 </div>
 
-            </div>
+            </article>
 
 
             <!-- CONNECTEDCARE PROJECT -->
-            <div class="project-card">
 
-                <p class="project-category">HEALTHCARE TECHNOLOGY CONCEPT</p>
+            <article class="project-card connectedcare-project reveal">
 
-                <h3>ConnectedCare</h3>
+                <div class="project-topline">
 
-                <p>
-                    A healthcare technology concept focused on improving
-                    access to independent doctors, appointment bookings
-                    and patient-controlled medical records.
-                </p>
+                    <p class="project-category">
+                        02 / HEALTHCARE TECHNOLOGY CONCEPT
+                    </p>
 
-                <h4>Project Overview</h4>
+                    <span class="project-status status-development">
+                        CONCEPT DEVELOPMENT
+                    </span>
 
-                <p>
-                    ConnectedCare aims to make it easier for patients
-                    to discover independent healthcare professionals,
-                    check availability and manage appointments through
-                    a digital platform.
-                </p>
-
-                <p>
-                    The concept also explores patient-controlled
-                    medical records, where patients can authorise
-                    healthcare professionals to access relevant
-                    information with their consent.
-                </p>
-
-                <div class="project-tech">
-                    <span>Healthcare Technology</span>
-                    <span>UI/UX</span>
-                    <span>Digital Innovation</span>
                 </div>
 
-            </div>
+
+                <div class="connectedcare-header">
+
+                    <div class="connectedcare-heading">
+
+                        <p class="project-overline">
+                            TECHNOLOGY WITH A HUMAN PURPOSE
+                        </p>
+
+                        <div class="connectedcare-brand">
+
+                            <span class="care-symbol">+</span>
+
+                            <span>
+                                Connected<span>Care</span>
+                            </span>
+
+                        </div>
+
+                        <h3>
+                            Making healthcare
+                            more accessible.
+                        </h3>
+
+                        <p class="project-summary">
+
+                            ConnectedCare is a healthcare technology
+                            concept focused on connecting patients
+                            with independent healthcare professionals
+                            through a digital platform.
+
+                        </p>
+
+                    </div>
+
+
+                    <!-- CONNECTEDCARE INTERFACE PREVIEW -->
+
+                    <div class="care-preview">
+
+                        <div class="care-preview-top">
+
+                            <span>ConnectedCare</span>
+
+                            <span class="care-preview-status">
+                                ● PATIENT PORTAL
+                            </span>
+
+                        </div>
+
+
+                        <div class="care-welcome">
+
+                            <p>YOUR HEALTH, YOUR CHOICE.</p>
+
+                            <h4>Healthcare, connected.</h4>
+
+                        </div>
+
+
+                        <div class="care-search">
+
+                            <span>⌕</span>
+
+                            Find a healthcare professional...
+
+                        </div>
+
+
+                        <div class="care-preview-cards">
+
+                            <div class="care-mini-card">
+
+                                <span class="mini-icon">✚</span>
+
+                                <div>
+
+                                    <strong>General Practitioner</strong>
+
+                                    <small>Find available doctors</small>
+
+                                </div>
+
+                                <span>↗</span>
+
+                            </div>
+
+
+                            <div class="care-mini-card">
+
+                                <span class="mini-icon">♡</span>
+
+                                <div>
+
+                                    <strong>Patient Records</strong>
+
+                                    <small>Your information, your control</small>
+
+                                </div>
+
+                                <span>↗</span>
+
+                            </div>
+
+
+                            <div class="care-mini-card">
+
+                                <span class="mini-icon">◷</span>
+
+                                <div>
+
+                                    <strong>Appointments</strong>
+
+                                    <small>Manage your bookings</small>
+
+                                </div>
+
+                                <span>↗</span>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="care-preview-footer">
+
+                            HEALTHCARE ACCESS · PATIENT-CENTRED DESIGN
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <div class="care-mission">
+
+                    <span class="detail-label">
+                        THE IDEA BEHIND CONNECTEDCARE
+                    </span>
+
+                    <h4>
+                        Healthcare should not be difficult
+                        to access or manage.
+                    </h4>
+
+                    <p>
+
+                        The concept was inspired by the need to
+                        improve access to independent doctors,
+                        particularly in smaller towns and
+                        underserved communities.
+
+                        We want to explore how a digital platform
+                        could make finding healthcare professionals,
+                        managing appointments and accessing personal
+                        medical information easier for patients.
+
+                    </p>
+
+                </div>
+
+
+                <div class="care-features">
+
+                    <div class="care-feature">
+
+                        <span class="feature-number">01 / DISCOVERY</span>
+
+                        <h4>Find Independent Doctors</h4>
+
+                        <p>
+
+                            Help patients discover healthcare
+                            professionals across different
+                            medical specialities.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="care-feature">
+
+                        <span class="feature-number">02 / BOOKINGS</span>
+
+                        <h4>Appointment Management</h4>
+
+                        <p>
+
+                            Explore appointment booking,
+                            doctor availability, rescheduling
+                            and appointment reminders.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="care-feature">
+
+                        <span class="feature-number">03 / RECORDS</span>
+
+                        <h4>Patient-Controlled Records</h4>
+
+                        <p>
+
+                            Give patients a central place to
+                            manage their medical history,
+                            allergies, medications and documents.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="care-feature">
+
+                        <span class="feature-number">04 / CONSENT</span>
+
+                        <h4>Privacy & Consent</h4>
+
+                        <p>
+
+                            Explore a consent-based access model
+                            where patients authorise healthcare
+                            professionals to view relevant records.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="care-feature">
+
+                        <span class="feature-number">05 / PAYMENTS</span>
+
+                        <h4>Payment Options</h4>
+
+                        <p>
+
+                            Explore cash and medical aid payment
+                            options, with greater visibility
+                            of potential healthcare costs.
+
+                        </p>
+
+                    </div>
+
+
+                    <div class="care-feature">
+
+                        <span class="feature-number">06 / ACCESS</span>
+
+                        <h4>Patient-Centred Healthcare</h4>
+
+                        <p>
+
+                            Build around accessibility,
+                            informed choices and a more
+                            convenient patient experience.
+
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="care-principle">
+
+                    <span>OUR GUIDING PRINCIPLE</span>
+
+                    <h4>
+                        Your health information. Your permission. Your control.
+                    </h4>
+
+                </div>
+
+
+                <div class="project-tech">
+
+                    <span>Healthcare Technology</span>
+                    <span>UI/UX Design</span>
+                    <span>Digital Innovation</span>
+                    <span>Privacy by Design</span>
+                    <span>POPIA Considerations</span>
+
+                </div>
+
+            </article>
 
         </section>
 
 
-        <!-- CONTACT SECTION -->
+        <!-- =================================
+             CONTACT SECTION
+        ================================== -->
+
         <section id="contact" class="section contact-section">
 
-            <p class="intro">GET IN TOUCH</p>
+            <div class="contact-content reveal">
 
-            <h2>Let's Connect<span>.</span></h2>
+                <p class="intro">04 / THE NEXT CONNECTION</p>
 
-            <p class="contact-description">
-                I am open to opportunities, professional connections,
-                internships and graduate programmes in the IT industry.
-            </p>
+                <h2>
 
-            <div class="contact-links">
+                    Good things start
+                    <br>
+
+                    with a <span class="gradient-text">conversation.</span>
+
+                </h2>
+
+                <p class="contact-description">
+
+                    I'm open to professional connections,
+                    internships, graduate opportunities,
+                    collaborations and conversations about technology.
+
+                    If you're working on something interesting,
+                    I'd love to hear about it.
+
+                </p>
+
 
                 <a href="mailto:makhosazanamthembu20@gmail.com?subject=Professional%20Enquiry"
-                   class="contact-card">
+                   class="btn primary-btn contact-main-btn">
 
-                    <h3>Email</h3>
-                    <p>Get in touch with me</p>
-
-                </a>
-
-                <a href="https://www.linkedin.com/in/makhosazana-mthembu-882abb321/"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="contact-card">
-
-                    <h3>LinkedIn</h3>
-                    <p>Connect professionally</p>
+                    SAY HELLO ↗
 
                 </a>
 
-                <a href="https://github.com/zana-19"
-                   target="_blank"
-                   rel="noopener noreferrer"
-                   class="contact-card">
 
-                    <h3>GitHub</h3>
-                    <p>Explore my repositories</p>
+                <div class="contact-links">
 
-                </a>
+                    <a href="mailto:makhosazanamthembu20@gmail.com">
+
+                        <span>✉</span>
+                        EMAIL
+
+                    </a>
+
+
+                    <a href="https://www.linkedin.com/in/makhosazana-mthembu-882abb321/"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <span>↗</span>
+                        LINKEDIN
+
+                    </a>
+
+
+                    <a href="https://github.com/zana-19"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <span>⌘</span>
+                        GITHUB
+
+                    </a>
+
+                </div>
 
             </div>
 
@@ -433,14 +1298,26 @@
     </main>
 
 
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; <span id="year"></span> Zana. All rights reserved.</p>
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="footer">
+
+        <p class="copyright">
+
+            © <span id="year"></span> ZANA.
+            BUILT WITH CURIOSITY AND CODE.
+
+        </p>
+
+        <p>DESIGNED IN SOUTH AFRICA.</p>
+
     </footer>
 
 
-    <!-- JAVASCRIPT -->
     <script src="script.js"></script>
 
 </body>
+
 </html>
