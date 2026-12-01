@@ -280,6 +280,13 @@ footer {
     .nav-links {
         gap: 10px;
     }
+   
+/* Active navigation link */
+
+.nav-links a.active {
+    color: var(--blue);
+    font-weight: bold;
+}
 
     .hero h1 {
         font-size: 36px;
