@@ -1,44 +1,38 @@
 
-// ===================================
-// ZANA'S PORTFOLIO
-// JavaScript
-// ===================================
+/* =====================================
+   AUTOMATIC FOOTER YEAR
+===================================== */
 
-
-// 1. Automatically update copyright year
-
-const yearElement = document.querySelector("footer p");
+const yearElement = document.getElementById("year");
 
 if (yearElement) {
-    yearElement.innerHTML =
-        `&copy; ${new Date().getFullYear()} Zana. All rights reserved.`;
+    yearElement.textContent = new Date().getFullYear();
 }
 
 
-// 2. Highlight active navigation section
+/* =====================================
+   ACTIVE NAVIGATION ON SCROLL
+===================================== */
 
 const sections = document.querySelectorAll("main section");
 const navigationLinks = document.querySelectorAll(".nav-links a");
 
-window.addEventListener("scroll", () => {
+function updateActiveNavigation() {
 
     let currentSection = "";
 
-    sections.forEach(section => {
+    sections.forEach((section) => {
 
-        const sectionTop = section.offsetTop - 150;
-        const sectionBottom = sectionTop + section.offsetHeight;
+        const sectionTop = section.offsetTop;
+        const sectionHeight = section.offsetHeight;
 
-        if (
-            window.scrollY >= sectionTop &&
-            window.scrollY < sectionBottom
-        ) {
+        if (window.scrollY >= sectionTop - 150) {
             currentSection = section.getAttribute("id");
         }
 
     });
 
-    navigationLinks.forEach(link => {
+    navigationLinks.forEach((link) => {
 
         link.classList.remove("active");
 
@@ -48,10 +42,16 @@ window.addEventListener("scroll", () => {
 
     });
 
-});
+}
+
+window.addEventListener("scroll", updateActiveNavigation);
+
+updateActiveNavigation();
 
 
-// 3. Log a welcome message
+/* =====================================
+   CONSOLE WELCOME MESSAGE
+===================================== */
 
-console.log("Welcome to Zana's portfolio!");
-console.log("Cybersecurity | Network Engineering | Technology");
+console.log("Welcome to Zana's IT Portfolio.");
+console.log("Security & Network Engineering");
