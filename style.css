@@ -1,4 +1,3 @@
-
 /* =========================================
    ZANA PORTFOLIO
    AFTER HOURS × CYBERSECURITY
@@ -353,6 +352,12 @@ section {
     background: var(--purple);
     color: #11111a;
     transform: translateY(-4px);
+}
+
+.btn:focus-visible,
+.prototype-link:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 3px;
 }
 
 
@@ -1057,9 +1062,11 @@ section {
     margin-top: 12px;
 }
 
+/* HOW IT WORKS: three steps side by side */
+
 .security-list {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(3, 1fr);
     gap: 12px;
 }
 
@@ -1096,6 +1103,15 @@ section {
 
 .contribution-box h4 {
     color: var(--lime);
+}
+
+/* PROJECT LINKS (view code / project report) */
+
+.project-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-top: 35px;
 }
 
 .team-section {
@@ -1429,6 +1445,55 @@ section {
 }
 
 
+/* CONNECTEDCARE FIGMA PROTOTYPE */
+
+.prototype-intro {
+    max-width: 850px;
+    color: var(--grey);
+    font-size: 12px;
+    line-height: 1.9;
+}
+
+.prototype-embed {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    margin-top: 25px;
+
+    border: 1px solid rgba(182,255,92,0.25);
+    border-radius: 12px;
+    overflow: hidden;
+
+    background: #0f1a14;
+}
+
+.prototype-embed iframe {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.prototype-link {
+    display: inline-block;
+    margin-top: 18px;
+
+    color: var(--lime);
+    font-family: var(--mono);
+    font-size: 10px;
+    letter-spacing: 1px;
+
+    transition: 0.3s ease;
+}
+
+.prototype-link:hover {
+    color: var(--cyan);
+}
+
+
 /* CONNECTEDCARE FEATURES */
 
 .care-features {
@@ -1704,6 +1769,10 @@ section {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .security-list {
+        grid-template-columns: 1fr;
+    }
+
     .care-features {
         grid-template-columns: repeat(2, 1fr);
     }
@@ -1792,6 +1861,17 @@ section {
     .hero {
         min-height: auto;
         padding: 130px 23px 70px;
+    }
+
+    /* The status line is longer now, so let it wrap neatly */
+    .availability {
+        align-items: flex-start;
+        border-radius: 14px;
+        line-height: 1.6;
+    }
+
+    .availability .status-dot {
+        margin-top: 6px;
     }
 
     .hero h1 {
@@ -1914,6 +1994,11 @@ section {
         grid-template-columns: 1fr;
     }
 
+    .project-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
     .team-list {
         grid-template-columns: 1fr;
     }
@@ -1937,6 +2022,11 @@ section {
 
     .care-mission h4 {
         font-size: 21px;
+    }
+
+    /* Taller embed on phones so the prototype stays usable */
+    .prototype-embed {
+        aspect-ratio: 4 / 5;
     }
 
     .care-features {
